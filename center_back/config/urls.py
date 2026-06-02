@@ -17,10 +17,10 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-from form.views import create_client
+from form.views import create_client, get_clients
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('client/',create_client),
-
+    path('clients/', get_clients),
 ]
